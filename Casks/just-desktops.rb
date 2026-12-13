@@ -1,11 +1,13 @@
 cask "just-desktops" do
-  version "0.2.0"
-  sha256 "899e716251670ea443a969edf3423f583bdfbd5dd36bb0cc5fac158a0e336e49"
+  version "0.2.1"
+  sha256 "2204a5a137a418edd5689800e13ecd16432c88bac4021ba00c4044a5b716251d"
 
   url "https://github.com/n-seiji/just-desktops/releases/download/v#{version}/just-desktops-#{version}.app.zip"
   name "just-desktops"
   desc "Minimal workspace switcher and focus border"
   homepage "https://github.com/n-seiji/just-desktops"
+
+  auto_updates true
 
   depends_on macos: :ventura
 
