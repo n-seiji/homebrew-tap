@@ -1,6 +1,6 @@
 cask "just-desktops" do
-  version "0.2.1"
-  sha256 "2204a5a137a418edd5689800e13ecd16432c88bac4021ba00c4044a5b716251d"
+  version "0.2.2"
+  sha256 "5ebe338874ed863a595a7833064635abf831a8589ec4d635da9ca299c1b4275b"
 
   url "https://github.com/n-seiji/just-desktops/releases/download/v#{version}/just-desktops-#{version}.app.zip"
   name "just-desktops"
